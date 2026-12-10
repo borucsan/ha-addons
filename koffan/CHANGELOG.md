@@ -1,3 +1,8 @@
+## 2.20.0-1
+
+- Updated Koffan to version 2.20.0 (2.18.0: new items at top/bottom of a section, configurable `SESSION_DURATION`; 2.19.0: Markdown import; 2.20.0: Markdown export, larger import files accepted).
+- No database migration in 2.18.0–2.20.0.
+
 ## 2.17.0-1
 
 - Updated Koffan to version 2.17.0 (move products between lists, offline store lock fix).

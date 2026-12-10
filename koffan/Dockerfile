@@ -1,5 +1,5 @@
 # Base image lives here: Supervisor 2026.04+ no longer takes it from build.yaml.
-FROM ghcr.io/pansalut/koffan:v2.17.0
+FROM ghcr.io/pansalut/koffan:v2.20.0
 
 ARG BUILD_VERSION
 

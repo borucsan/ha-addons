@@ -3,8 +3,8 @@
 # supergateway bridges it to Streamable HTTP and enforces the access token.
 FROM node:24-slim
 
-ARG KARAKEEP_MCP_VERSION=0.35.0
-ARG SUPERGATEWAY_VERSION=4.2.2
+ARG KARAKEEP_MCP_VERSION=0.36.0
+ARG SUPERGATEWAY_VERSION=4.4.0
 
 RUN npm install -g \
       "@karakeep/mcp@${KARAKEEP_MCP_VERSION}" \

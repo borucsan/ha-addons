@@ -1,3 +1,7 @@
+## 1.0.2
+
+- Updated `@karakeep/mcp` to 0.36.0 and `supergateway` to 4.4.0.
+
 ## 1.0.1
 
 - Changed the host port to 8766: Mealie MCP Server already uses 8765, so the two add-ons could not run together. Clients must use `http://<Home Assistant IP>:8766/mcp`.

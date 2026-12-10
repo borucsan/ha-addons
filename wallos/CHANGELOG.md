@@ -1,3 +1,8 @@
+## 6.1.0-1
+
+- Updated Wallos to version 6.1.0 (5.11.3–5.13.1: security fixes; 6.0.0: data export/import, expanded API, 2FA endpoint; 6.0.1: scheduled jobs run once in Docker; 6.1.0: proxy handling fixes).
+- **Breaking change in 6.0.0:** importing data replaces what the account has, with a warning first. Back up the add-on before upgrading.
+
 ## 5.11.2-1
 
 - Updated Wallos to version 5.11.2 (5.10.3–5.10.4 XSS fixes, 5.11.0 colored folders, mark/unmark paid, second exchange-rate provider, instance-level notification servers, pay-period statistics, 5.11.2 subscription frequency validation).

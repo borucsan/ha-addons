@@ -4,7 +4,7 @@ FROM python:3.12-slim AS builder
 
 COPY --from=ghcr.io/astral-sh/uv:0.8.22 /uv /bin/uv
 
-ARG MEALIE_MCP_REF=86ebf379536cf2b3a07c2007798db02894c51f21
+ARG MEALIE_MCP_REF=35b629f473268ad02044d12e54962c33808b4e6e
 ADD https://github.com/rldiao/mealie-mcp-server/archive/${MEALIE_MCP_REF}.tar.gz /tmp/src.tar.gz
 RUN mkdir /app && tar -xzf /tmp/src.tar.gz -C /app --strip-components=1
 
