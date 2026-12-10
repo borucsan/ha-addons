@@ -36,6 +36,13 @@ _MCP server (Streamable HTTP) that gives AI assistants access to Karakeep._
 
 _Free self-hosted groceries list for families and shared households._
 
+### [Koffan MCP Server](./koffan_mcp)
+
+![Supports aarch64 Architecture][aarch64-shield]
+![Supports amd64 Architecture][amd64-shield]
+
+_MCP server (Streamable HTTP) that gives AI assistants access to Koffan shopping lists._
+
 ### [Mealie Discord Import](./mealie_discord_import)
 
 ![Supports aarch64 Architecture][aarch64-shield]

@@ -1,0 +1,6 @@
+configuration:
+  koffan_url:
+    name: Koffan URL
+    description: URL of your Koffan instance reachable from Home Assistant, e.g. http://koffan:8080 for the Koffan add-on from this repository (no trailing slash).
+network:
+  8767/tcp: MCP endpoint (Streamable HTTP, path /mcp/<Koffan API token>)
