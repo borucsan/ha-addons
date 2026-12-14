@@ -15,12 +15,21 @@ This repository contains the following add-ons
 
 _Local-first personal finance app for Home Assistant._
 
+> **Deprecated** — install the [Home Assistant Community Apps](https://github.com/hassio-addons/repository) version instead.
+
 ### [Wallos](./wallos)
 
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
 
 _Open-source personal subscription tracker for Home Assistant._
+
+### [Arr MCP Server](./arr_mcp)
+
+![Supports aarch64 Architecture][aarch64-shield]
+![Supports amd64 Architecture][amd64-shield]
+
+_MCP server (Streamable HTTP) that gives AI assistants access to Sonarr, Radarr, Lidarr, and Prowlarr._
 
 ### [Karakeep MCP Server](./karakeep_mcp)
 

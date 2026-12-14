@@ -1,3 +1,7 @@
+## 26.12.0-2
+
+- Marked the add-on as deprecated. Install the actively maintained Home Assistant Community Apps version instead: add the repository `https://github.com/hassio-addons/repository` and install **Actual Budget** from there.
+
 ## 26.12.0-1
 
 - Updated Actual Budget to version 26.12.0.

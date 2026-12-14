@@ -1,0 +1,28 @@
+# https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
+name: Arr MCP Server
+version: "1.0.0"
+slug: arr_mcp
+description: MCP server (Streamable HTTP) that gives AI assistants access to Sonarr, Radarr, Lidarr, and Prowlarr
+url: "https://github.com/borucsan/ha-addons/tree/main/arr_mcp"
+arch:
+  - aarch64
+  - amd64
+init: false
+ports:
+  8768/tcp: 8768
+ports_description:
+  8768/tcp: MCP endpoint (Streamable HTTP, path /mcp)
+options:
+  auth_token: ""
+  read_only: false
+schema:
+  sonarr_url: str?
+  sonarr_api_key: password?
+  radarr_url: str?
+  radarr_api_key: password?
+  lidarr_url: str?
+  lidarr_api_key: password?
+  prowlarr_url: str?
+  prowlarr_api_key: password?
+  auth_token: password
+  read_only: bool?

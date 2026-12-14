@@ -22,6 +22,10 @@
 [releases]: https://github.com/borucsan/ha-addons/releases
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
 
+> [!WARNING]
+> **This add-on is deprecated** and is no longer maintained or updated.
+> Install **Actual Budget** from the [Home Assistant Community Apps](https://github.com/hassio-addons/repository) repository instead — it is actively maintained and supports ingress. Add the repository URL `https://github.com/hassio-addons/repository` in **Settings → Add-ons → Add-on store → Repositories**, then install the **Actual Budget** app there.
+
 This add-on runs [Actual Budget](https://actualbudget.org) inside Home Assistant OS.
 
 Actual Budget is a local-first, privacy-focused personal finance application with a powerful budgeting interface.
